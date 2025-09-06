@@ -1,0 +1,105 @@
+.result{
+    background-image: url("https://www.shutterstock.com/image-vector/black-background-dark-abstract-isolated-260nw-1450907549.jpg");
+    height: 100vh;
+  background-repeat: no-repeat;
+  background-size:cover ;
+  height: 100%;
+ 
+  
+}
+
+
+
+
+
+.box2{
+    width: 1500px;
+    gap: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around; 
+    margin:50px auto ;  
+    background-image:url("./video/1231212.gif")  ;
+    height: 100vh;
+  background-repeat: no-repeat;
+  background-size:cover ;
+}
+.data{
+    width: 300px;
+    height: 300px;
+    border: 2px solid rgb(14, 22, 234);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 200px;
+    color: rgb(25, 215, 92);
+
+}
+.data:hover{
+    width:350px ;
+    height:350px ;
+    background-image:url("./video/1231212.gif") ;
+    height:30vh;
+    border-radius:350px ;
+  background-repeat: no-repeat;
+  background-size:cover ;
+}
+
+
+
+.box1{
+    width: 1500px;
+    gap: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; 
+    margin:50px auto ;  
+}
+.data1{
+    width: 300px;
+    height: 400px;
+    border: 2px solid blue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 80px;
+    background-image: url("./video/502517_6e9c5.gif");
+    box-shadow: 10px 10px rgb(224, 151, 17);
+    color: rgb(14, 11, 33);
+}
+.data1:hover{
+    width: 350px;
+    height:450px ;
+    background-color: rgb(220, 164, 90);
+    color: rgb(179, 189, 29);
+}
+.box{
+    width: 1500px;
+    gap: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; 
+    margin:50px auto ;  
+}
+.data2{
+    width: 300px;
+    height: 300px;
+    border: 2px solid green;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url("./video/161616.webp");
+    border-radius:50px ;
+}
+
+.data2:hover{
+    width: 350px;
+    height:350px ;
+    background-color: rgb(220, 107, 90);
+    color: rgb(224, 222, 244);
+}
+
+
